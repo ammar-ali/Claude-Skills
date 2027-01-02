@@ -1,5 +1,5 @@
 ---
-name: new-android-app-blueprint
+name: new-android-project
 description: Master blueprint for starting a new Android app from scratch. Gives the fixed 22-step order of work and which skill to use at each step (research, business model, versioning, signing, Firebase, AdMob, RevenueCat, features, tests, Figma, events, website, privacy policy, release, Remote Config, localization, R8). Use at the start of any brand-new Android project, or when asked "what is the next step" on one.
 ---
 
